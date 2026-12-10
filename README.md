@@ -34,6 +34,9 @@ module "github-connector" {
 }
 ```
 For the next step, check the [gha-admin](https://registry.terraform.io/modules/infrahouse/gha-admin/aws/latest) module.
+
+<!-- BEGIN_TF_DOCS -->
+
 ## Requirements
 
 | Name | Version |
@@ -69,3 +72,4 @@ No modules.
 | Name | Description |
 |------|-------------|
 | <a name="output_gh_openid_connect_provider_arn"></a> [gh\_openid\_connect\_provider\_arn](#output\_gh\_openid\_connect\_provider\_arn) | ARN of the created GitHub connector. |
+<!-- END_TF_DOCS -->
